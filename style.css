@@ -1,0 +1,223 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar{
+  height: 60px;
+  background-color: seagreen;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+.logo{
+  color: white;
+  font-weight: bold;
+}
+
+.logo span{
+  color: black;
+}
+
+.navlist{
+  display: flex;
+  gap: 20px;
+}
+
+.navlist a{
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.navlist a:hover{
+  color: orange;
+}
+
+.nav-right{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+
+
+#menu-toggle{
+  display: none;
+}
+
+.nav-btn{
+  display: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@media(max-width: 780px){
+
+  .navlist{
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: seagreen;
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+  }
+
+  #menu-toggle:checked ~ .navlist{
+    display: flex;
+  }
+
+  .nav-btn{
+    display: block;
+  }
+}
+/*Home page*/
+section{
+
+  background-color: lightgreen;
+  /*background-image: linear-gradient(rgba(0,0,0,-0.1)),url("cloud.jpg");*/
+  background-size: cover;
+
+
+}
+.hero {
+    height: 100vh;
+    background: url('image1.jpg') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(30px);}
+    to {opacity:1; transform: translateY(0);}
+}
+@media(max-width: 780px){
+
+.hero {
+        height: 60vh;
+        padding: 10px;
+    }
+
+    .hero-content {
+        padding: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 18px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+  }
+
+/* About page */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+@media(max-width: 780px){
+section {
+        padding: 30px;
+    }
+  }
+/*Service*/
+  .flex {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+@media(max-width: 780px){
+.flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    
+    .card {
+        width: 80%;
+    }
+  }
+
+  /*<!-- Jobs */
+
+  button {
+    padding: 10px 5px;
+    border: none;
+    background: tomato;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: black;
+}
+/* Contact */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+form input, textarea {
+    margin: 10px;
+    padding: 10px;
+}
+
+@media(max-width: 780px){
+form {
+        width: 80%;
+    }
+
+}
+
+/* login form */
+.auth-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+@media(max-width: 780px){
+ .auth-box {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Footer */
+footer {
+    background: deepskyblue;
+    color: white;
+    padding: 10px;
+}
+footer .p{
+  text-align: center;
+}
